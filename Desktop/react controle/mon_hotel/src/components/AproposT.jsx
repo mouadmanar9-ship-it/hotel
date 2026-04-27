@@ -10,7 +10,7 @@ function Apropos() {
         <div className="text">
           <h2>À propos</h2>
           <p>
-            Bienvenue à l’Hôtel Lumière, un lieu de détente et de luxe au cœur
+            Bienvenue à l'Hôtel Lumière, un lieu de détente et de luxe au cœur
             de la ville. Nous offrons des services exceptionnels pour rendre
             votre séjour inoubliable.
           </p>

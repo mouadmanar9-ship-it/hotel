@@ -1,8 +1,8 @@
-import Header from "./components/Header";
-import Apropos from "./components/Apropos";
-import Services from "./components/Services";
-import Chambres from "./components/Chambres";
-import Contact from "./components/Contact";
+import Header from "./components/HeaderT";
+import Apropos from "./components/AproposT";
+import Services from "./components/ServiceTop";
+import Chambres from "./components/ChambreTop";
+import Contact from "./components/ContactTop";
 
 function App() {
   return (

@@ -1,4 +1,4 @@
-import Service from "./Service";
+import Service from "./ServiceItem";
 
 function Services() {
   const servicesData = [

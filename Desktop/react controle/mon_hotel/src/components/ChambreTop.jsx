@@ -1,4 +1,4 @@
-import Chambre from "./Chambre";
+import Chambre from "./ChambreItem";
 
 function Chambres() {
   const chambresData = [
